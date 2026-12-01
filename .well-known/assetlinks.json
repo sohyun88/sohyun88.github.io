@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sohyun88.color",
+    "sha256_cert_fingerprints": ["95:DB:70:AF:60:D8:68:D9:93:C4:73:47:00:76:7C:3A:34:77:10:3A:5D:51:82:BF:AA:7E:16:9F:71:B0:B4:82"]
+  }
+}]
